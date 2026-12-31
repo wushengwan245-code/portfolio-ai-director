@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 
 <html lang="zh-CN">
 
@@ -54,6 +54,16 @@ body{background:transparent;overflow-x:hidden}
 .work-trailer video{display:block;width:100%;max-height:780px;background:#000}
 .work-trailer .work-switch{padding:18px 24px 0;margin:0}
 @media(max-width:760px){.about{min-height:auto;padding:76px 6vw}.about-grid{grid-template-columns:1fr}.portrait{max-height:none}.work-list{gap:48px}}
+</style>
+<style id="layout-v3-center">
+/* Center the works column on the same axis as the section title, and give each project more breathing room */
+.projects>.section-lead{margin-left:max(0px,calc((100% - var(--max))/2))}
+.projects>.category-bar{margin-left:max(0px,calc((100% - var(--max))/2))}
+.category-section{margin-left:auto!important;margin-right:auto!important;margin-bottom:clamp(84px,8vw,128px)}
+.category-section:last-child{margin-bottom:0}
+.work-list{gap:clamp(76px,6vw,110px)}
+.work-item{gap:30px}
+@media(max-width:760px){.work-list{gap:56px}.category-section{margin-bottom:64px}}
 </style>
 </head><body><canvas id="silver-flow" aria-hidden="true"></canvas>
 
