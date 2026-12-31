@@ -65,6 +65,42 @@ body{background:transparent;overflow-x:hidden}
 .work-item{gap:30px}
 @media(max-width:760px){.work-list{gap:56px}.category-section{margin-bottom:64px}}
 </style>
+<style id="layout-about-v4">
+/* About block rebuilt to match the reference design: left identity + right portrait, 3 columns, bottom skills */
+.about.about-v4{display:block;min-height:0;padding:clamp(96px,6.5vw,140px) clamp(32px,6vw,140px) clamp(48px,4.5vw,100px) 0;position:relative;overflow:hidden}
+.about.about-v4::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 70% at 86% 6%,rgba(226,196,150,.20),rgba(226,196,150,0) 60%),radial-gradient(50% 50% at 100% 70%,rgba(226,196,150,.08),rgba(226,196,150,0) 70%),linear-gradient(180deg,rgba(24,22,20,.55),rgba(8,9,10,.15))}
+.about.about-v4>*{max-width:none;width:100%;position:relative;z-index:1;padding-left:clamp(32px,6vw,140px)}
+.v4-top{display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:clamp(16px,2.5vw,48px);align-items:start}
+.v4-name{font-family:Georgia,"Songti SC","SimSun",serif;font-weight:400;font-size:clamp(48px,6.2vw,110px);letter-spacing:.08em;line-height:1.05;margin:0;color:#f3ead9}
+.v4-roman{font-family:Georgia,"Times New Roman",serif;letter-spacing:.34em;font-size:clamp(11px,.95vw,17px);color:#c9bfae;margin:clamp(10px,1vw,18px) 0 clamp(18px,1.6vw,30px)}
+.v4-rule{height:1px;background:linear-gradient(90deg,rgba(226,205,170,.55),rgba(226,205,170,.12) 62%,rgba(226,205,170,0));margin:0 0 clamp(16px,1.4vw,26px)}
+.v4-rule-short{max-width:150px;margin:clamp(14px,1.3vw,24px) 0 clamp(14px,1.2vw,22px)}
+.v4-role{font-family:Georgia,"Songti SC","SimSun",serif;font-size:clamp(17px,1.55vw,28px);color:#f0e7d6;letter-spacing:.06em}
+.v4-role-en{font-family:Georgia,"Times New Roman",serif;letter-spacing:.2em;font-size:clamp(10px,.86vw,15px);color:#b9ae9c;line-height:1.9;margin-top:8px}
+.v4-contact{display:flex;flex-direction:column;gap:clamp(8px,.8vw,14px);color:#d9d4cb;font-size:clamp(12px,1vw,17px);line-height:1.5}
+.v4-contact a{color:#d9d4cb;text-decoration:none;transition:.2s}
+.v4-contact a:hover{color:#fff}
+.v4-ico{display:inline-block;width:1.7em;color:#e8d6b4;font-size:.95em}
+.v4-portrait-wrap{position:relative;align-self:start;margin-top:calc(-1 * clamp(30px,4vw,80px));min-height:clamp(240px,34vw,520px);overflow:hidden}
+.v4-portrait-wrap::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(12,12,13,.95) 0,rgba(12,12,13,0) 22%),linear-gradient(180deg,rgba(12,12,13,.9) 0,rgba(12,12,13,0) 14%),linear-gradient(0deg,rgba(12,12,13,.45) 0,rgba(12,12,13,0) 30%)}
+.v4-portrait{display:block;width:100%;height:clamp(260px,36vw,560px);object-fit:cover;object-position:50% 26%;filter:grayscale(1) contrast(1.05);border:0;border-radius:0;box-shadow:none;-webkit-mask-image:linear-gradient(180deg,#000 58%,rgba(0,0,0,.55) 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 58%,rgba(0,0,0,.55) 82%,transparent 100%)}
+.v4-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(20px,2.4vw,46px)}
+.v4-col{padding:0 clamp(16px,2.6vw,52px);min-width:0}
+.v4-col:first-child{padding-left:0}
+.v4-col+.v4-col{border-left:1px solid rgba(255,255,255,.16)}
+.v4-h{font-family:Georgia,"Songti SC","SimSun",serif;font-weight:400;font-size:clamp(24px,2.5vw,40px);line-height:1.2;margin:0;letter-spacing:.06em;color:#f3ead9}
+.v4-sub{font-family:Georgia,"Times New Roman",serif;letter-spacing:.28em;font-size:clamp(10px,.8vw,14px);color:#b9ae9c;margin:clamp(6px,.6vw,10px) 0 clamp(14px,1.6vw,28px)}
+.v4-p{color:#cfcac1;font-size:clamp(13px,1.02vw,18px);line-height:1.95;margin:0}
+.v4-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:clamp(8px,1vw,18px);color:#d4cfc6;font-size:clamp(12px,.96vw,17px);line-height:1.6}
+.v4-exp li{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.v4-exp em{font-style:normal;white-space:nowrap;color:#c3bdb2;font-size:.92em;letter-spacing:.01em}
+.v4-skills{margin-top:clamp(22px,2.6vw,50px)}
+.v4-skills-head{display:flex;align-items:baseline;gap:clamp(10px,1.2vw,22px)}
+.v4-skills-head .v4-sub{margin:0}
+.v4-skills .v4-rule{margin:clamp(10px,1vw,18px) 0 clamp(12px,1.2vw,22px)}
+.v4-skills-line{color:#d4cfc6;font-size:clamp(12px,.98vw,17px);letter-spacing:.02em}
+@media(max-width:900px){.about.about-v4{padding:96px 6vw 64px}.about.about-v4>*{padding-left:0}.v4-top{grid-template-columns:1fr}.v4-portrait-wrap{margin:8px 0 0;min-height:0}.v4-portrait{height:auto;max-height:420px;object-fit:cover}.v4-cols{grid-template-columns:1fr;gap:clamp(24px,4vw,40px)}.v4-col{padding:0!important;border-left:0!important}.v4-exp li{flex-wrap:wrap}}
+</style>
 </head><body><canvas id="silver-flow" aria-hidden="true"></canvas>
 
 <nav class="nav"><div class="navlinks"><a href="#home">Home</a><a href="#about">About me</a><a href="#reflection">创作心得</a><a href="#categories">Projects / 分类</a><a href="#contact">Contact</a></div></nav>
@@ -73,7 +109,26 @@ body{background:transparent;overflow-x:hidden}
 
 <main>
 
-<section class="section about" id="about"><div class="eyebrow">ABOUT ME / 关于我</div><div class="about-grid"><img class="portrait" src="portrait.png" alt="刘骁健头像"><div><h1 class="name">刘骁健</h1><div class="roman">LIU XIAOJIAN</div><div class="role">AI短剧导演　/　AI＋VR内容导演</div><p class="intro">具备 AI 漫剧、短剧及品牌广告全流程制作经验，擅长剧本开发、分镜脚本、AI 制作、后期审片与运营投流协同。担任 PICO 首批 AI＋VR 全景漫剧《天才机甲师》项目总导演，具备制作团队、管线与 SOP 从零搭建经验，能够将制作方法沉淀为 SKILL，并转化为面向具体业务的 Agent。关注市场需求，善于把握观众痛点、剧情爽点与商业交付。</p><div class="contactline"><a href="tel:13017315509">☎　130 1731 5509</a><a href="mailto:1905457016@qq.com">✉　1905457016@qq.com</a><span>⌖　长沙 · 可考虑全国机会</span></div></div></div></section>
+<section class="section about about-v4" id="about">
+<div class="v4-top">
+<div class="v4-id">
+<h1 class="v4-name">刘骁健</h1>
+<div class="v4-roman">LIU XIAOJIAN</div>
+<div class="v4-rule"></div>
+<div class="v4-role">AI短剧导演　/　AI+VR内容导演</div>
+<div class="v4-role-en">AI SHORT DRAMA DIRECTOR<br>AI+VR CONTENT DIRECTOR</div>
+<div class="v4-rule v4-rule-short"></div>
+<div class="v4-contact"><a href="tel:13017315509"><span class="v4-ico">☎</span>130 1731 5509</a><a href="mailto:1905457016@qq.com"><span class="v4-ico">✉</span>1905457016@qq.com</a><span><span class="v4-ico">⌖</span>长沙 · 可考虑全国机会</span></div>
+</div>
+<div class="v4-portrait-wrap"><img class="v4-portrait" src="portrait.png" alt="刘骁健肖像"></div>
+</div>
+<div class="v4-cols">
+<div class="v4-col"><h2 class="v4-h">个人简介</h2><div class="v4-sub">PROFILE</div><p class="v4-p">具备AI漫剧、短剧及品牌广告全流程制作经验，擅长剧本开发、分镜脚本、AI制作、后期审片与运营投流协同。关注市场需求，善于把握观众痛点、剧情爽点与商业交付。</p></div>
+<div class="v4-col"><h2 class="v4-h">工作经历</h2><div class="v4-sub">EXPERIENCE</div><ul class="v4-list v4-exp"><li><span>湖南花火漫剧文化科技有限公司</span><em>2026.08 – 至今</em></li><li><span>长沙空境传序文化科技有限公司</span><em>2026.01 – 2026.07</em></li><li><span>长沙灵启智能有限公司</span><em>2025.08 – 2025.12</em></li></ul></div>
+<div class="v4-col"><h2 class="v4-h">代表项目</h2><div class="v4-sub">PROJECTS</div><ul class="v4-list v4-proj"><li>《亿万富豪的落跑妻》</li><li>《西游：修仙界第一农场主》</li><li>《其他项目》</li></ul></div>
+</div>
+<div class="v4-skills"><div class="v4-skills-head"><span class="v4-h">核心技能</span><span class="v4-sub">SKILLS</span></div><div class="v4-rule"></div><div class="v4-skills-line">导演 / 编剧 / 分镜设计 / 叙事节奏 / AI视频与图像 / 大模型与后期工作流</div></div>
+</section>
 
 <section class="section projects" id="categories">
 <div class="eyebrow">PROJECT INDEX / 分类作品集</div>
